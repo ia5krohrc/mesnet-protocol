@@ -1,0 +1,150 @@
+[
+ {
+  "name": "01_private_message_1200Bd",
+  "baud": 1200,
+  "frames": [
+   {
+    "desc": "M from IA5KRO to OK1SIM, id 17, flags 2: \"Hello Michal, this is a MesNet test from Elba. 73!\"",
+    "hex": "9e 96 62 a6 92 9a e0 92 82 6a 96 a4 9e 61 03 f0 1e 4d 11 02 48 65 6c 6c 6f 20 4d 69 63 68 61 6c 2c 20 74 68 69 73 20 69 73 20 61 20 4d 65 73 4e 65 74 20 74 65 73 74 20 66 72 6f 6d 20 45 6c 62 61 2e 20 37 33 21 3e e3"
+   }
+  ]
+ },
+ {
+  "name": "02_private_message_deflate_1200Bd",
+  "baud": 1200,
+  "frames": [
+   {
+    "desc": "M from IA5KRO to OK1SIM, id 18, flags 3 (deflate): \"MesNet compression test: this longer message is sent with raw DEFLATE because the compressed payload is smaller than the plain text. MesNet compression test: this longer message is sent with raw DEFLATE.\"",
+    "hex": "9e 96 62 a6 92 9a e0 92 82 6a 96 a4 9e 61 03 f0 1e 4d 12 03 ad 8e cb 0d c2 50 0c 04 5b d9 0a 52 00 37 24 c2 89 70 a2 01 93 ac f2 2c f9 7d f4 6c 14 e8 1e 25 07 2a e0 be 33 b3 13 fd ce c0 5c 73 eb 74 d7 5a 10 f4 38 21 92 3a ac 96 95 1d 99 ee b2 12 ea 70 96 c0 a6 91 d0 65 c3 65 bc de ce 8f 11 4f ce f2 72 22 12 7f 2a 2e 68 f2 b1 2a cb c1 65 31 63 47 24 29 c7 ac 99 e8 de 7a c7 80 e9 1f 27 86 2f 9c 73"
+   }
+  ]
+ },
+ {
+  "name": "03_ack_4_bytes_1200Bd",
+  "baud": 1200,
+  "frames": [
+   {
+    "desc": "A from IA5KRO to OK1SIM, id 42, report 7 dB, flags 1 (HAM Radio Control 2.1 style, 4 bytes)",
+    "hex": "9e 96 62 a6 92 9a e0 92 82 6a 96 a4 9e 61 03 f0 1e 41 2a 07 01 45 71"
+   }
+  ]
+ },
+ {
+  "name": "04_ack_2_bytes_1200Bd",
+  "baud": 1200,
+  "frames": [
+   {
+    "desc": "A from IA5KRO to OK1SIM, id 42 (short form, 2 bytes)",
+    "hex": "9e 96 62 a6 92 9a e0 92 82 6a 96 a4 9e 61 03 f0 1e 41 2a 4d f2"
+   }
+  ]
+ },
+ {
+  "name": "05_cq_message_1200Bd",
+  "baud": 1200,
+  "frames": [
+   {
+    "desc": "M from IA5KRO to CQ, id 19, flags 0: \"CQ CQ de IA5KRO MesNet test :) <3 :+1:\"",
+    "hex": "86 a2 40 40 40 40 e0 92 82 6a 96 a4 9e 61 03 f0 1e 4d 13 00 43 51 20 43 51 20 64 65 20 49 41 35 4b 52 4f 20 4d 65 73 4e 65 74 20 74 65 73 74 20 3a 29 20 3c 33 20 3a 2b 31 3a a3 11"
+   }
+  ]
+ },
+ {
+  "name": "06_presence_1200Bd",
+  "baud": 1200,
+  "frames": [
+   {
+    "desc": "P from IA5KRO to CQ: \"JN52CT QRV MesNet\"",
+    "hex": "86 a2 40 40 40 40 e0 92 82 6a 96 a4 9e 61 03 f0 1e 50 4a 4e 35 32 43 54 20 51 52 56 20 4d 65 73 4e 65 74 ab 2c"
+   }
+  ]
+ },
+ {
+  "name": "07_burst_message_plus_presence_1200Bd",
+  "baud": 1200,
+  "frames": [
+   {
+    "desc": "M from IA5KRO to OK1SIM, id 20, flags 2: \"Two frames in one transmission\"",
+    "hex": "9e 96 62 a6 92 9a e0 92 82 6a 96 a4 9e 61 03 f0 1e 4d 14 02 54 77 6f 20 66 72 61 6d 65 73 20 69 6e 20 6f 6e 65 20 74 72 61 6e 73 6d 69 73 73 69 6f 6e 37 43"
+   },
+   {
+    "desc": "P from IA5KRO to CQ: \"JN52CT\"",
+    "hex": "86 a2 40 40 40 40 e0 92 82 6a 96 a4 9e 61 03 f0 1e 50 4a 4e 35 32 43 54 7b 57"
+   }
+  ]
+ },
+ {
+  "name": "01_private_message_300Bd",
+  "baud": 300,
+  "frames": [
+   {
+    "desc": "M from IA5KRO to OK1SIM, id 17, flags 2: \"Hello Michal, this is a MesNet test from Elba. 73!\"",
+    "hex": "9e 96 62 a6 92 9a e0 92 82 6a 96 a4 9e 61 03 f0 1e 4d 11 02 48 65 6c 6c 6f 20 4d 69 63 68 61 6c 2c 20 74 68 69 73 20 69 73 20 61 20 4d 65 73 4e 65 74 20 74 65 73 74 20 66 72 6f 6d 20 45 6c 62 61 2e 20 37 33 21 3e e3"
+   }
+  ]
+ },
+ {
+  "name": "02_private_message_deflate_300Bd",
+  "baud": 300,
+  "frames": [
+   {
+    "desc": "M from IA5KRO to OK1SIM, id 18, flags 3 (deflate): \"MesNet compression test: this longer message is sent with raw DEFLATE because the compressed payload is smaller than the plain text. MesNet compression test: this longer message is sent with raw DEFLATE.\"",
+    "hex": "9e 96 62 a6 92 9a e0 92 82 6a 96 a4 9e 61 03 f0 1e 4d 12 03 ad 8e cb 0d c2 50 0c 04 5b d9 0a 52 00 37 24 c2 89 70 a2 01 93 ac f2 2c f9 7d f4 6c 14 e8 1e 25 07 2a e0 be 33 b3 13 fd ce c0 5c 73 eb 74 d7 5a 10 f4 38 21 92 3a ac 96 95 1d 99 ee b2 12 ea 70 96 c0 a6 91 d0 65 c3 65 bc de ce 8f 11 4f ce f2 72 22 12 7f 2a 2e 68 f2 b1 2a cb c1 65 31 63 47 24 29 c7 ac 99 e8 de 7a c7 80 e9 1f 27 86 2f 9c 73"
+   }
+  ]
+ },
+ {
+  "name": "03_ack_4_bytes_300Bd",
+  "baud": 300,
+  "frames": [
+   {
+    "desc": "A from IA5KRO to OK1SIM, id 42, report 7 dB, flags 1 (HAM Radio Control 2.1 style, 4 bytes)",
+    "hex": "9e 96 62 a6 92 9a e0 92 82 6a 96 a4 9e 61 03 f0 1e 41 2a 07 01 45 71"
+   }
+  ]
+ },
+ {
+  "name": "04_ack_2_bytes_300Bd",
+  "baud": 300,
+  "frames": [
+   {
+    "desc": "A from IA5KRO to OK1SIM, id 42 (short form, 2 bytes)",
+    "hex": "9e 96 62 a6 92 9a e0 92 82 6a 96 a4 9e 61 03 f0 1e 41 2a 4d f2"
+   }
+  ]
+ },
+ {
+  "name": "05_cq_message_300Bd",
+  "baud": 300,
+  "frames": [
+   {
+    "desc": "M from IA5KRO to CQ, id 19, flags 0: \"CQ CQ de IA5KRO MesNet test :) <3 :+1:\"",
+    "hex": "86 a2 40 40 40 40 e0 92 82 6a 96 a4 9e 61 03 f0 1e 4d 13 00 43 51 20 43 51 20 64 65 20 49 41 35 4b 52 4f 20 4d 65 73 4e 65 74 20 74 65 73 74 20 3a 29 20 3c 33 20 3a 2b 31 3a a3 11"
+   }
+  ]
+ },
+ {
+  "name": "06_presence_300Bd",
+  "baud": 300,
+  "frames": [
+   {
+    "desc": "P from IA5KRO to CQ: \"JN52CT QRV MesNet\"",
+    "hex": "86 a2 40 40 40 40 e0 92 82 6a 96 a4 9e 61 03 f0 1e 50 4a 4e 35 32 43 54 20 51 52 56 20 4d 65 73 4e 65 74 ab 2c"
+   }
+  ]
+ },
+ {
+  "name": "07_burst_message_plus_presence_300Bd",
+  "baud": 300,
+  "frames": [
+   {
+    "desc": "M from IA5KRO to OK1SIM, id 20, flags 2: \"Two frames in one transmission\"",
+    "hex": "9e 96 62 a6 92 9a e0 92 82 6a 96 a4 9e 61 03 f0 1e 4d 14 02 54 77 6f 20 66 72 61 6d 65 73 20 69 6e 20 6f 6e 65 20 74 72 61 6e 73 6d 69 73 73 69 6f 6e 37 43"
+   },
+   {
+    "desc": "P from IA5KRO to CQ: \"JN52CT\"",
+    "hex": "86 a2 40 40 40 40 e0 92 82 6a 96 a4 9e 61 03 f0 1e 50 4a 4e 35 32 43 54 7b 57"
+   }
+  ]
+ }
+]
